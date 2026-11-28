@@ -1,9 +1,10 @@
 # Convite digital MR 15
 
 ## Páginas
-- `/` — envelope → (clique) vídeo de abertura → convite estático com os 3 botões
+- `/` — envelope → (clique) vídeo de abertura → convite estático com os 4 botões
 - `/confirmar` — formulário de confirmação de presença (abre dentro do convite, sem trocar de página)
 - `/presentes` — sugestões de presentes e tamanhos
+- `/dress-code` — sugestão de traje (esporte fino)
 - `/admin` — lista de confirmados (protegida por senha), com busca, remoção e download em planilha (CSV)
 
 ## Rodar local

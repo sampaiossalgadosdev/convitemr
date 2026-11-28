@@ -86,8 +86,8 @@ app.use(express.static(path.join(__dirname, 'public'), {
   },
 }));
 
-// Tudo é um documento só: /confirmar e /presentes entregam o mesmo index.html, que abre direto na tela correspondente
-app.get(['/confirmar', '/presentes'], (req, res) => {
+// Tudo é um documento só: /confirmar, /presentes e /dress-code entregam o mesmo index.html, que abre direto na tela correspondente
+app.get(['/confirmar', '/presentes', '/dress-code'], (req, res) => {
   res.setHeader('Cache-Control', SEM_CACHE);
   res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });

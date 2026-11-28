@@ -219,3 +219,24 @@ video.layer {
 .tamanhos span { flex: 1; }
 .tamanhos strong { font-weight: 400; letter-spacing: .5px; }
 .presentes-box .link-voltar { margin-top: 3%; }
+
+/* Tela de dress code (mesmo visual da confirmação) */
+.dress-box { top: 30%; }
+.dress-icone {
+  display: block;
+  width: 11cqw;
+  height: 11cqw;
+  margin: 0 auto 3%;
+  fill: none;
+  stroke: #1f3a6b;
+  stroke-width: 1.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.dress-box h1 { margin-bottom: 5%; }
+.dress-box .texto {
+  font-size: 3.4cqw;
+  line-height: 1.55;
+  opacity: .9;
+  margin-bottom: 4%;
+}
